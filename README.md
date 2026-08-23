@@ -92,48 +92,6 @@
 
 ---
 
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itz-ayush-raj&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itz-ayush-raj&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=itz-ayush-raj&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/itz-ayush-raj/itz-ayush-raj/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-</p>
-
----
-
-## 📊 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itz-ayush-raj&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub Contribution Graph"/>
-</p>
-
----
-
-## 🎯 Current Focus
-
-```text
-DSA & Problem Solving       ███████████░░░  Improving
-Python Development          █████████████░  Strong
-SQL & Databases              ███████████░░░  Improving
-Power BI & Data Analytics    ████████████░░  Building
-Machine Learning             █████████░░░░░  Learning
-Web Development              ███████████░░░  Building
-Git & GitHub                  █████████████░  Active
-```
-
----
 
 ## 🌱 Currently Learning
 
@@ -148,7 +106,6 @@ Git & GitHub                  █████████████░  Active
 
 ## 🏆 Highlights
 
-🏅 **Ideathon 2025 Winner**
 
 🎓 **B.Tech – Computer Science & Engineering**
 
